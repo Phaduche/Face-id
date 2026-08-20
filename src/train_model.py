@@ -9,7 +9,7 @@ import numpy as np
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Train an LBPH face recognizer")
+    parser = argparse.ArgumentParser(description="LBPH model trainer")
     parser.add_argument("--faces-root", type=Path, default=Path("data/faces"))
     parser.add_argument("--model", type=Path, default=Path("models/lbph.yml"))
     parser.add_argument("--labels", type=Path, default=Path("models/labels.json"))
@@ -48,4 +48,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

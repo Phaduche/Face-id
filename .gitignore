@@ -4,7 +4,6 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 
-# 개인정보 및 학습 산출물
 data/faces/
 data/trials.csv
 models/*.yml
@@ -12,9 +11,7 @@ models/*.yaml
 models/labels.json
 models/threshold_policy.json
 
-# 장치 비밀정보
 firmware/faceid_bottle_controller/include/secrets.h
 
-# PlatformIO
 firmware/faceid_bottle_controller/.pio/
 firmware/faceid_bottle_controller/.vscode/

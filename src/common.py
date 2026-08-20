@@ -40,7 +40,6 @@ def normalized_face(frame: np.ndarray, cascade: cv2.CascadeClassifier) -> tuple[
 
 
 def similarity_from_lbph_distance(distance: float) -> float:
-    """Convert the lower-is-better LBPH distance into a bounded display score."""
     return float(np.clip(100.0 * (1.0 - distance / 200.0), 0.0, 100.0))
 
 
@@ -65,4 +64,3 @@ def request_unlock(device_url: str, token: str, score: float, timeout: float = 3
         timeout=timeout,
     )
     response.raise_for_status()
-

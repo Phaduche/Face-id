@@ -18,7 +18,7 @@ from .common import (
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Run face authentication and ESP32-CAM bottle lock control")
+    parser = argparse.ArgumentParser(description="Face lock controller")
     parser.add_argument("--device-url", required=True)
     parser.add_argument("--token", required=True)
     parser.add_argument("--authorized-person", default="authorized")
@@ -94,4 +94,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

@@ -10,7 +10,7 @@ from .common import CASCADE_PATH, fetch_frame, normalized_face
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Collect registered-user face samples from ESP32-CAM")
+    parser = argparse.ArgumentParser(description="Face sample capture")
     parser.add_argument("--device-url", required=True)
     parser.add_argument("--person", default="authorized")
     parser.add_argument("--samples", type=int, default=100)
@@ -61,4 +61,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

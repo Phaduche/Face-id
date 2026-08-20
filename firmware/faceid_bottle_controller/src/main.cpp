@@ -5,7 +5,6 @@
 #include "esp_camera.h"
 #include "secrets.h"
 
-// AI-Thinker ESP32-CAM camera pins
 #define PWDN_GPIO_NUM 32
 #define RESET_GPIO_NUM -1
 #define XCLK_GPIO_NUM 0
@@ -23,7 +22,7 @@
 #define HREF_GPIO_NUM 23
 #define PCLK_GPIO_NUM 22
 
-constexpr int SERVO_PIN = 13;  // microSD is not used
+constexpr int SERVO_PIN = 13;
 constexpr int LOCK_ANGLE = 18;
 constexpr int UNLOCK_ANGLE = 92;
 constexpr unsigned long UNLOCK_DURATION_MS = 3500;
@@ -149,4 +148,3 @@ void loop() {
   }
   delay(2);
 }
-

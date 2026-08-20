@@ -30,7 +30,7 @@ def brightness_state(brightness: float) -> str:
 def reward_for(score: float, label: int, threshold: float) -> float:
     accepted = score >= threshold
     if accepted and label == 0:
-        return -25.0  # false acceptance: strongest penalty
+        return -25.0
     if not accepted and label == 1:
         return -3.0
     if accepted and label == 1:
@@ -100,7 +100,7 @@ def train_q_policy(
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Train brightness-aware face-auth thresholds with offline Q-learning")
+    parser = argparse.ArgumentParser(description="Q-learning threshold trainer")
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--output", type=Path, default=Path("models/threshold_policy.json"))
     parser.add_argument("--episodes", type=int, default=300)
@@ -119,4 +119,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

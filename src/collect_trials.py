@@ -11,7 +11,7 @@ from .common import CASCADE_PATH, fetch_frame, normalized_face, similarity_from_
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Collect labeled face-auth scores for threshold learning")
+    parser = argparse.ArgumentParser(description="Face score logger")
     parser.add_argument("--device-url", required=True)
     parser.add_argument("--actual-label", required=True, type=int, choices=(0, 1))
     parser.add_argument("--samples", type=int, default=60)
@@ -62,4 +62,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
